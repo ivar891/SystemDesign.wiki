@@ -15,4 +15,8 @@ jot down the features and base the discussion and design based on these steps
 
 3)back of envelope calculations 
 ball park estimates of storage space etc
+how many users 
+daily user counts 
+avg photo size
+
 
